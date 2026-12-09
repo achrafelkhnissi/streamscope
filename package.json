@@ -446,6 +446,6 @@
     "serialize-javascript": "7.1.4"
   },
   "dependencies": {
-    "@swaggerexpert/jsonpath": "4.0.5"
+    "@swaggerexpert/jsonpath": "4.1.0"
   }
 }
